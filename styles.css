@@ -128,3 +128,28 @@ footer{background:#0b1c17}
 .image-frame img{aspect-ratio:2.5/1;object-fit:contain;background:#e8f1ed}
 @media(max-width:600px){.hero h1{font-size:clamp(47px,10.5vw,59px)}}
 
+/* More of the Christmas story in the palette, art and winter details. */
+.snow{opacity:.55;background-image:radial-gradient(2px 2px at 30px 40px,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 120px 190px,#fff 99%,transparent),radial-gradient(2px 2px at 250px 100px,#fff 99%,transparent),radial-gradient(1px 1px at 340px 260px,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 435px 305px,#fff 99%,transparent),radial-gradient(2px 2px at 510px 170px,#fff 99%,transparent);background-size:540px 430px}
+.snow:before{background-image:radial-gradient(1px 1px at 28px 35px,#fff 99%,transparent),radial-gradient(2px 2px at 147px 96px,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 241px 201px,#fff 99%,transparent),radial-gradient(2px 2px at 370px 165px,#fff 99%,transparent),radial-gradient(1px 1px at 465px 243px,#fff 99%,transparent);background-size:510px 300px;opacity:.72}
+.snow:after{background-image:radial-gradient(1px 1px at 68px 65px,#fff 99%,transparent),radial-gradient(2px 2px at 229px 171px,#fff 99%,transparent),radial-gradient(1px 1px at 385px 115px,#fff 99%,transparent);background-size:600px 390px}
+.image-frame:after{background:radial-gradient(circle at 5% 93%,#fff5cf 0 2px,#e6bd77 3px 4px,transparent 5px),radial-gradient(circle at 20% 85%,#ffd1c2 0 2px,#ce5346 3px 4px,transparent 5px),radial-gradient(circle at 35% 78%,#e0f6ff 0 2px,#76a9c2 3px 4px,transparent 5px),radial-gradient(circle at 50% 74%,#fff5cf 0 2px,#e6bd77 3px 4px,transparent 5px),radial-gradient(circle at 65% 78%,#e0f2ce 0 2px,#82a66b 3px 4px,transparent 5px),radial-gradient(circle at 80% 85%,#ffd1c2 0 2px,#ce5346 3px 4px,transparent 5px),radial-gradient(circle at 95% 93%,#fff5cf 0 2px,#e6bd77 3px 4px,transparent 5px),linear-gradient(174deg,transparent 46%,#c79c59 48%,#c79c59 51%,transparent 53%);filter:drop-shadow(0 0 7px #ffdf9a)}
+.christmas-lore{position:relative;display:grid;grid-template-columns:154px 1fr;align-items:center;gap:26px;margin-top:55px;padding:34px 42px;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 0% 100%,#e168553f,transparent 38%),linear-gradient(118deg,#244837,#18382b 57%,#8b3834);border:1px solid #dcbf7c88;box-shadow:0 18px 42px #233c2f19}
+.christmas-lore:before{content:"";position:absolute;inset:8px;border:1px solid #f1dba54d;border-radius:14px;pointer-events:none}
+.lore-badge{width:128px;height:128px;display:flex;align-items:center;justify-content:center;gap:5px;border-radius:50%;background:radial-gradient(circle at 34% 26%,#fffdf4,#e4edf0 70%);border:5px solid #e8c77d;box-shadow:0 0 0 7px #f4dda71a,0 10px 24px #10281e70;color:#bb4b40;transform:rotate(-8deg)}
+.lore-badge span{font-size:17px;color:#dda946}.lore-badge i{font-style:normal;font-size:52px;color:#668f91}
+.lore-copy{position:relative;z-index:1}.lore-kicker{font-size:9px;letter-spacing:.18em;color:#f2d89e;margin:0 0 10px;font-weight:700}
+.lore-copy h3{font-family:var(--serif);font-size:clamp(25px,3vw,37px);line-height:1.2;color:#fff9e9;font-weight:500;margin:0 0 11px}
+.lore-copy h3 span{color:#f3d288}.lore-copy h3 b{color:#f58f77;font-weight:600;white-space:nowrap}
+.lore-copy>p:not(.lore-kicker){font-size:12px;line-height:1.75;color:#e3e9dc;max-width:760px;margin:0 0 12px}
+.lore-footnote{font-size:9px;letter-spacing:.04em;color:#d9bd88}
+.lore-snow{position:absolute;color:#f4e3b5;opacity:.52;pointer-events:none}.lore-snow-one{right:25px;top:15px;font-size:24px;animation:ornament-sway 5s ease-in-out infinite alternate}.lore-snow-two{right:40px;bottom:15px;font-size:19px;color:#a8d7e3;animation:sparkle-wink 4s ease-in-out infinite}
+.memory-card:nth-child(1){background:linear-gradient(150deg,#fffefa,#f4fbf6)}
+.memory-card:nth-child(2){background:linear-gradient(150deg,#fffefa,#eff7fc)}
+.memory-card:nth-child(1) .memory-icon{background:#fff0d6;color:#c75845}
+.memory-card:nth-child(2) .memory-icon{background:#e2f2f5;color:#5592a0}
+.memory-card:nth-child(3){background:linear-gradient(145deg,#c25144,#9e3734)}
+.token-card{background:radial-gradient(ellipse at 87% -10%,#a5483e5e,transparent 42%),radial-gradient(ellipse at 5% 105%,#6691a34b,transparent 40%),linear-gradient(120deg,#1d4031,#183528 64%,#2b4534)}
+@media(max-width:850px){.christmas-lore{grid-template-columns:112px 1fr;gap:19px;padding:29px 28px}.lore-badge{width:104px;height:104px}.lore-badge i{font-size:42px}}
+@media(max-width:600px){.christmas-lore{grid-template-columns:1fr;gap:17px;text-align:center;padding:27px 22px;margin-top:34px}.lore-badge{width:80px;height:80px;border-width:4px;margin:auto}.lore-badge i{font-size:33px}.lore-badge span{font-size:12px}.lore-copy h3{font-size:28px}.lore-copy h3 b{white-space:normal}.lore-snow-one{right:17px;top:10px;font-size:18px}.lore-snow-two{right:17px;bottom:9px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){.lore-snow-one,.lore-snow-two{animation:none!important}}
+
